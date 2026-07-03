@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Peminjaman - PERPUSKU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">PERPUSKU</a>
+
+            <input type="checkbox" id="menuToggle" class="menu-toggle">
+            <label for="menuToggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="navbar">
+                <a href="index.html">Beranda</a>
+                <a href="pinjam.html">Form Pinjam</a>
+                <a href="data.html" class="active">Data Peminjaman</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Data Peminjaman Buku</h1>
+                <p class="desc">Data yang disimpan dari form akan tampil pada tabel berikut.</p>
+
+                <div class="table-top">
+                    <p id="jumlahData">0 data peminjaman</p>
+                    <button id="hapusSemua" class="btn btn-danger">Hapus Semua</button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Nama</th>
+                                <th>NIM</th>
+                                <th>Judul Buku</th>
+                                <th>Kategori</th>
+                                <th>Tanggal</th>
+                                <th>Keterangan</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="isiTabel"></tbody>
+                    </table>
+                </div>
+
+                <div id="dataKosong" class="empty-box">
+                    <p>Belum ada data peminjaman buku.</p>
+                    <a href="pinjam.html" class="btn btn-primary">Tambah Data</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 PERPUSKU - Tugas Pemrograman Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

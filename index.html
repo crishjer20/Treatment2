@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERPUSKU - Sistem Peminjaman Buku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">PERPUSKU</a>
+
+            <input type="checkbox" id="menuToggle" class="menu-toggle">
+            <label for="menuToggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="navbar">
+                <a href="index.html" class="active">Beranda</a>
+                <a href="pinjam.html">Form Pinjam</a>
+                <a href="data.html">Data Peminjaman</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Sistem Peminjaman Buku Perpustakaan</h1>
+                <p>Website sederhana untuk mencatat data peminjaman buku dan menampilkannya dalam bentuk tabel.</p>
+
+                <div class="hero-button">
+                    <a href="pinjam.html" class="btn btn-primary">Pinjam Buku</a>
+                    <a href="data.html" class="btn btn-secondary">Lihat Data</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Kategori Buku</h2>
+                <p class="desc">Beberapa kategori buku yang tersedia di perpustakaan.</p>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Pemrograman</h3>
+                        <p>Buku tentang HTML, CSS, JavaScript, dan dasar pemrograman.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Basis Data</h3>
+                        <p>Buku yang membahas database, SQL, dan pengelolaan data.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Jaringan</h3>
+                        <p>Buku tentang konsep jaringan komputer dan keamanan jaringan.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Manajemen</h3>
+                        <p>Buku tentang manajemen, bisnis, dan pengelolaan organisasi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Cara Menggunakan</h2>
+
+                <div class="step-grid">
+                    <div class="step">
+                        <span>1</span>
+                        <h3>Isi Form</h3>
+                        <p>Masukkan data peminjam dan buku yang dipinjam.</p>
+                    </div>
+
+                    <div class="step">
+                        <span>2</span>
+                        <h3>Simpan Data</h3>
+                        <p>Data akan diproses menggunakan JavaScript.</p>
+                    </div>
+
+                    <div class="step">
+                        <span>3</span>
+                        <h3>Lihat Tabel</h3>
+                        <p>Data peminjaman akan tampil pada halaman tabel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 PERPUSKU - Tugas Pemrograman Web</p>
+    </footer>
+
+</body>
+</html>
